@@ -1,0 +1,39 @@
+# Build outputs
+*.iso
+*.img
+*.raw
+*.qcow2
+*.vdi
+*.vmdk
+*.log
+
+# Debian Live build directories
+.chroot/
+.binary/
+.cache/
+.build/
+*.build
+
+# Temporary and editor files
+*.tmp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets and local-only configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
